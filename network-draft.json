@@ -1,0 +1,97 @@
+{
+  "network_policy": {
+    "type": "restricted",
+    "presets": [
+      "package_managers"
+    ],
+    "egress_rules": [
+      {
+        "host": "agenciabrasil.ebc.com.br"
+      },
+      {
+        "host": "api.gdeltproject.org"
+      },
+      {
+        "host": "api.worldbank.org"
+      },
+      {
+        "host": "argos-net.com"
+      },
+      {
+        "host": "content.guardianapis.com"
+      },
+      {
+        "host": "earthquake.usgs.gov"
+      },
+      {
+        "host": "en.yna.co.kr"
+      },
+      {
+        "host": "feeds.bbci.co.uk"
+      },
+      {
+        "host": "feeds.npr.org"
+      },
+      {
+        "host": "news.un.org"
+      },
+      {
+        "host": "rss.dw.com"
+      },
+      {
+        "host": "rthk.hk"
+      },
+      {
+        "host": "techcrunch.com"
+      },
+      {
+        "host": "timesofindia.indiatimes.com"
+      },
+      {
+        "host": "www.abc.net.au"
+      },
+      {
+        "host": "www.africanews.com"
+      },
+      {
+        "host": "www.aljazeera.com"
+      },
+      {
+        "host": "www.cbc.ca"
+      },
+      {
+        "host": "www.channelnewsasia.com"
+      },
+      {
+        "host": "www.chinanews.com.cn"
+      },
+      {
+        "host": "www.cnbc.com"
+      },
+      {
+        "host": "www.ecb.europa.eu"
+      },
+      {
+        "host": "www.federalreserve.gov"
+      },
+      {
+        "host": "www.gdacs.org"
+      },
+      {
+        "host": "www.rnz.co.nz"
+      },
+      {
+        "host": "www.sabcnews.com"
+      },
+      {
+        "host": "www.thehindu.com"
+      },
+      {
+        "host": "www.who.int"
+      },
+      {
+        "host": "www3.nhk.or.jp"
+      }
+    ]
+  }
+}
